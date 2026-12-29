@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gs-agents"
+version = "0.1.0"
+description = "An agent built around an existing language model that plans steps and uses tools, with a readable step-by-step trace."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[project.urls]
+Repository = "https://github.com/Adam-Xsi/GS-Agents"
+StudyLog = "https://github.com/Adam-Xsi/learning-in-public"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
